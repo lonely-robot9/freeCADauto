@@ -1,0 +1,28 @@
+{
+  "model_type": "package_box",
+  "model_name": "package_box",
+  "preview": true,
+  "output": {
+    "root_dir": "output",
+    "use_timestamp_subdir": true
+  },
+  "parameters": {
+    "base_length": 20.0,
+    "base_width": 20.0,
+    "base_height": 5.0,
+    "boss_length": 10.0,
+    "boss_width": 10.0,
+    "boss_height": 5.0,
+    "top_round_radius": 2.0,
+    "center_cut_length": 7.0,
+    "center_cut_width": 7.0,
+    "center_cut_depth": 7.0,
+    "corner_hole_radius": 1.0,
+    "corner_hole_offset_x": 1.5,
+    "corner_hole_offset_y": 1.5,
+    "corner_hole_depth": 5.0,
+    "lid_length": 20.0,
+    "lid_width": 20.0,
+    "lid_height": 2.0
+  }
+}

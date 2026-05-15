@@ -1,0 +1,9 @@
+.venv/
+.uv-cache/
+.freecad-state/
+.tmp/
+output/
+freecad/
+downloads/
+__pycache__/
+*.pyc

@@ -1,0 +1,10 @@
+[project]
+name = "freecad-automation"
+version = "0.1.0"
+description = "Portable FreeCAD automation scaffold for Windows now and Linux later."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = []
+
+[tool.uv]
+cache-dir = ".uv-cache"
